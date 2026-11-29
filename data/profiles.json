@@ -132,6 +132,16 @@
       "activitySeed": 1145
     },
     {
+      "id": "killerchg",
+      "name": "KillerChg",
+      "handle": "@c52myzdpwq",
+      "lifetimeTokens": 28100000000,
+      "peakTokens": 2526800000,
+      "longestTaskMinutes": 257,
+      "currentStreak": 26,
+      "longestStreak": 26
+    },
+    {
       "id": "christos-moshovitis",
       "name": "Christos Moshovitis",
       "handle": "@christospoachgroupin",
