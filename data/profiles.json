@@ -102,6 +102,19 @@
       "activitySeed": 1168
     },
     {
+      "id": "killerchg",
+      "name": "KillerChg",
+      "handle": "@c52myzdpwq",
+      "lifetimeTokens": 38100000000,
+      "peakTokens": 2526800000,
+      "longestTaskMinutes": 257,
+      "currentStreak": 40,
+      "longestStreak": 40,
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flag": "🇦🇷"
+    },
+    {
       "id": "vincent-defilippo",
       "name": "Vincent DeFilippo",
       "handle": "@ecoregreso",
@@ -115,19 +128,6 @@
       "currentStreak": 43,
       "longestStreak": 44,
       "activitySeed": 221
-    },
-    {
-      "id": "killerchg",
-      "name": "KillerChg",
-      "handle": "@c52myzdpwq",
-      "lifetimeTokens": 34900000000,
-      "peakTokens": 2526800000,
-      "longestTaskMinutes": 257,
-      "currentStreak": 36,
-      "longestStreak": 36,
-      "country": "Argentina",
-      "countryCode": "AR",
-      "flag": "🇦🇷"
     },
     {
       "id": "adrianmelic",
