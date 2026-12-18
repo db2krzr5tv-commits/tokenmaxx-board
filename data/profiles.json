@@ -72,6 +72,19 @@
       "activitySeed": 2215
     },
     {
+      "id": "killerchg",
+      "name": "KillerChg",
+      "handle": "@c52myzdpwq",
+      "lifetimeTokens": 46900000000,
+      "peakTokens": 2526800000,
+      "longestTaskMinutes": 257,
+      "currentStreak": 46,
+      "longestStreak": 46,
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flag": "🇦🇷"
+    },
+    {
       "id": "wushuang-arvin",
       "name": "之元",
       "handle": "@wushuang_arvin",
@@ -100,19 +113,6 @@
       "currentStreak": 36,
       "longestStreak": 36,
       "activitySeed": 1168
-    },
-    {
-      "id": "killerchg",
-      "name": "KillerChg",
-      "handle": "@c52myzdpwq",
-      "lifetimeTokens": 46900000000,
-      "peakTokens": 2526800000,
-      "longestTaskMinutes": 257,
-      "currentStreak": 46,
-      "longestStreak": 46,
-      "country": "Argentina",
-      "countryCode": "AR",
-      "flag": "🇦🇷"
     },
     {
       "id": "vincent-defilippo",
