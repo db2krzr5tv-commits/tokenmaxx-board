@@ -3,6 +3,16 @@
   "updatedAt": "2026-12-19T14:57:00.522Z",
   "profiles": [
     {
+      "id": "sam-carlton",
+      "name": "Sam Carlton",
+      "handle": "@ThatGuySam",
+      "lifetimeTokens": 124545138730,
+      "peakTokens": 3614665746,
+      "longestTaskMinutes": 946,
+      "currentStreak": 164,
+      "longestStreak": 164
+    },
+    {
       "id": "elias-george",
       "name": "Elias George",
       "handle": "@earnitsis",
