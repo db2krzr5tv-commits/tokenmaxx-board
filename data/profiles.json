@@ -52,6 +52,19 @@
       "longestStreak": 108
     },
     {
+      "id": "killerchg",
+      "name": "KillerChg",
+      "handle": "@c52myzdpwq",
+      "lifetimeTokens": 62100000000,
+      "peakTokens": 2799100000,
+      "longestTaskMinutes": 460,
+      "currentStreak": 55,
+      "longestStreak": 55,
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flag": "🇦🇷"
+    },
+    {
       "id": "bluebowls3629",
       "name": "quanstudios",
       "handle": "@quanstudios",
@@ -65,19 +78,6 @@
       "currentStreak": 27,
       "longestStreak": 27,
       "activitySeed": 1187
-    },
-    {
-      "id": "killerchg",
-      "name": "KillerChg",
-      "handle": "@c52myzdpwq",
-      "lifetimeTokens": 57500000000,
-      "peakTokens": 2799100000,
-      "longestTaskMinutes": 460,
-      "currentStreak": 52,
-      "longestStreak": 52,
-      "country": "Argentina",
-      "countryCode": "AR",
-      "flag": "🇦🇷"
     },
     {
       "id": "piyalitt-ittichaiwong",
