@@ -38,6 +38,19 @@
       "activitySeed": 1200
     },
     {
+      "id": "killerchg",
+      "name": "KillerChg",
+      "handle": "@c52myzdpwq",
+      "lifetimeTokens": 67300000000,
+      "peakTokens": 2804800000,
+      "longestTaskMinutes": 1301,
+      "currentStreak": 57,
+      "longestStreak": 57,
+      "country": "Argentina",
+      "countryCode": "AR",
+      "flag": "🇦🇷"
+    },
+    {
       "id": "josh-liljenquist",
       "name": "Josh Liljenquist",
       "handle": "@kb4fhcg5by",
@@ -50,19 +63,6 @@
       "longestTaskMinutes": 659,
       "currentStreak": 108,
       "longestStreak": 108
-    },
-    {
-      "id": "killerchg",
-      "name": "KillerChg",
-      "handle": "@c52myzdpwq",
-      "lifetimeTokens": 62100000000,
-      "peakTokens": 2799100000,
-      "longestTaskMinutes": 460,
-      "currentStreak": 55,
-      "longestStreak": 55,
-      "country": "Argentina",
-      "countryCode": "AR",
-      "flag": "🇦🇷"
     },
     {
       "id": "bluebowls3629",
